@@ -1,0 +1,32 @@
+Wolf 010 Open Source Hardware License
+
+This project uses multiple licenses depending on the component:
+
+HARDWARE DESIGNS & DOCUMENTATION
+Licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+
+You are free to:
+- Share — copy and redistribute the material in any medium or format
+- Adapt — remix, transform, and build upon the material
+- Commercial use — use the material for commercial purposes
+
+Under the following terms:
+- Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made
+- ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license
+
+FIRMWARE & SOFTWARE COMPONENTS
+Licensed under GNU General Public License v3.0 (GPL-3.0)
+https://www.gnu.org/licenses/gpl-3.0.html
+
+DEVELOPMENT TOOLS & UTILITIES
+Licensed under MIT License
+https://opensource.org/licenses/MIT
+
+TRADEMARKS
+"Wolf 010", "Wolf Innovations LLC", and associated logos are trademarks of Wolf Innovations LLC.
+
+For commercial licensing opportunities, contact: hello@wolf-innovations.com
+
+Copyright (c) 2025 Wolf Innovations LLC
+"For all the Wolfs out there"
